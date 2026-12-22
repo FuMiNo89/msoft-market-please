@@ -1,0 +1,22 @@
+name = "msoft-market-please"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "msoft-market-db"
+database_id = "REEMPLAZAR_CON_TU_D1_ID"
+
+# R2 Bucket
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "msoft-market-files"
+
+# Variables públicas
+[vars]
+COMMISSION_RATE = "0.10"
+MAX_DOWNLOADS = "5"
+DOWNLOAD_TTL_HOURS = "72"
+APP_NAME = "MSOFT Market Please"
