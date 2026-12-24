@@ -1,0 +1,4 @@
+# Copia este archivo como .dev.vars y rellena los valores
+QVAPAY_APP_ID=tu_app_id
+QVAPAY_APP_SECRET=tu_app_secret
+QVAPAY_WEBHOOK_SECRET=tu_webhook_secret

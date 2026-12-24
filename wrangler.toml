@@ -1,22 +1,28 @@
 name = "msoft-market-please"
 main = "src/index.ts"
-compatibility_date = "2024-11-01"
+compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-# D1 Database
+# ============ D1 Database ============
 [[d1_databases]]
 binding = "DB"
-database_name = "msoft-market-db"
-database_id = "REEMPLAZAR_CON_TU_D1_ID"
+database_name = "msoft-market"
+database_id = "YOUR_D1_DATABASE_ID"   # ← Reemplazar después de crear el D1
 
-# R2 Bucket
+# ============ R2 Bucket ============
 [[r2_buckets]]
-binding = "BUCKET"
+binding = "R2"
 bucket_name = "msoft-market-files"
 
-# Variables públicas
+# ============ Cron Trigger (Escrow 7 días) ============
+[triggers]
+crons = ["0 8 * * *"]   # Todos los días a las 08:00 UTC
+
+# ============ Variables de entorno (no secretos) ============
 [vars]
-COMMISSION_RATE = "0.10"
-MAX_DOWNLOADS = "5"
-DOWNLOAD_TTL_HOURS = "72"
-APP_NAME = "MSOFT Market Please"
+ENVIRONMENT = "production"
+
+# ============ Secrets (usar wrangler secret put) ============
+# QVAPAY_APP_ID
+# QVAPAY_APP_SECRET
+# QVAPAY_WEBHOOK_SECRET

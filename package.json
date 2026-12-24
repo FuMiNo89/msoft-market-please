@@ -2,19 +2,18 @@
   "name": "msoft-market-please",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "db:migrate": "wrangler d1 execute msoft-market-db --local --file=./migrations/0001_init.sql",
-    "db:migrate:prod": "wrangler d1 execute msoft-market-db --file=./migrations/0001_init.sql"
+    "db:migrate": "wrangler d1 migrations apply msoft-market --local",
+    "db:migrate:remote": "wrangler d1 migrations apply msoft-market --remote"
   },
   "dependencies": {
-    "hono": "^4.6.0"
+    "hono": "^4.6.12"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241022.0",
-    "wrangler": "^3.84.0",
-    "typescript": "^5.6.0"
+    "@cloudflare/workers-types": "^4.20241218.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^3.99.0"
   }
 }
