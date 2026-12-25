@@ -35,7 +35,7 @@ upload.post("/", async (c) => {
     return errorResponse("Solo se permiten PDF, ZIP o EPUB");
   }
 
-  const key = `products/${generateUUID()}-${file.name.replace(/[^a-zA-Z0-9._-]/g, "_")}`;
+   const key = `msoft-market/products/${generateUUID()}-${file.name.replace(/[^a-zA-Z0-9._-]/g, "_")}`; 
 
   try {
     const arrayBuffer = await file.arrayBuffer();
