@@ -7,7 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "msoft-market"
-database_id = "YOUR_D1_DATABASE_ID"   # ← Reemplazar después de crear el D1
+database_id = "fe0dec4f-e339-4f3a-8ebb-4e9ae8dee47e"
 
 # ============ R2 Bucket ============
 [[r2_buckets]]
