@@ -1,9 +1,12 @@
 export interface Env {
   DB: D1Database;
-  R2: R2Bucket;
   QVAPAY_APP_ID: string;
   QVAPAY_APP_SECRET: string;
   QVAPAY_WEBHOOK_SECRET: string;
+  FILEBASE_ACCESS_KEY: string;
+  FILEBASE_SECRET_KEY: string;
+  FILEBASE_BUCKET: string;
+  FILEBASE_ENDPOINT: string;
 }
 
 export interface Seller {
