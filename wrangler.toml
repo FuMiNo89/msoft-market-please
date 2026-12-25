@@ -9,11 +9,6 @@ binding = "DB"
 database_name = "msoft-market"
 database_id = "fe0dec4f-e339-4f3a-8ebb-4e9ae8dee47e"
 
-# ============ R2 Bucket ============
-[[r2_buckets]]
-binding = "R2"
-bucket_name = "msoft-market-files"
-
 # ============ Cron Trigger (Escrow 7 días) ============
 [triggers]
 crons = ["0 8 * * *"]   # Todos los días a las 08:00 UTC
